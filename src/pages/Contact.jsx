@@ -156,10 +156,10 @@ const Contact = () => {
                   <p className="text-xs font-medium text-slate-500">Email</p>
 
                   <a
-                    href="mailto:sigma7tech@outlook.com"
+                    href="mailto:info@7sigma.tech"
                     className="mt-1 block text-sm font-semibold text-white transition-colors hover:text-blue-400 sm:text-base"
                   >
-                    sigma7tech@outlook.com
+                    info@7sigma.tech
                   </a>
                 </div>
               </div>

@@ -126,13 +126,13 @@ export default function Footer() {
 
               {/* Email */}
               <a
-                href="mailto:sigma7tech@outlook.com"
+                href="mailto:info@7sigma.tech"
                 className="group flex items-start gap-3"
               >
                 <FiMail className="mt-1 shrink-0 text-blue-400" size={17} />
 
                 <span className="break-all text-sm leading-6 text-slate-400 transition-colors duration-300 group-hover:text-white">
-                  sigma7tech@outlook.com
+                  info@7sigma.tech
                 </span>
               </a>
 
